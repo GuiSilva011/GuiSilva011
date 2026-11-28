@@ -1,13 +1,6 @@
 <h1 align="center">Guilherme Silva</h1>
 
-<p align="center">Freelancer · Desenvolvimento web e mobile</p>
-
-<p align="center">
-  <img
-    src="https://visitor-badge.laobi.icu/badge?page_id=GuiSilva011.GuiSilva011&amp;left_text=Visitas&amp;left_color=gray&amp;right_color=black"
-    alt="Contador de visitas"
-  />
-</p>
+<p align="center">Freelancer · Desenvolvimento web </p>
 
 <h2 align="center">Sobre mim</h2>
 
