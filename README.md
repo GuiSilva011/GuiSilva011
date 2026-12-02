@@ -1,6 +1,6 @@
 <h1 align="center">Guilherme Silva</h1>
 
-<p align="center">Freelancer · Desenvolvimento web </p>
+<p align="center"> Desenvolvimento web </p>
 
 <h2 align="center">Sobre mim</h2>
 
