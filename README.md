@@ -37,6 +37,6 @@
 <a href="https://www.linkedin.com/in/guilherme-alexandre-da-silva-7105a2243/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Guilherme Silva" title="LinkedIn" width="32" height="32" />
 </a>
----
+
 ## 📊 GitHub Stats: 
 </picture> </p> <details> <summary>Contribuições e sequência de atividade</summary> <br /> <p> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=GuiSilva011&amp;locale=pt_BR&amp;background=00000000&amp;hide_border=true&amp;theme=highcontrast&amp;ring=E6EDF3&amp;fire=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideLabels=A0A0A0&amp;dates=A0A0A0&amp;stroke=30363D" /> <img src="https://streak-stats.demolab.com/?user=GuiSilva011&amp;locale=pt_BR&amp;background=00000000&amp;hide_border=true&amp;theme=default&amp;ring=1D1D1B&amp;fire=1D1D1B&amp;currStreakNum=1D1D1B&amp;sideNums=1D1D1B&amp;currStreakLabel=1D1D1B&amp;sideLabels=636363&amp;dates=636363&amp;stroke=D0D7DE" alt="Sequências de contribuições no GitHub" width="650" /> </picture> </p> </details>
